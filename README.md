@@ -1,4 +1,5 @@
-<img width="3840" height="1024" alt="image" src="https://github.com/user-attachments/assets/3f6803ad-97a7-443a-a820-bebba5182663" />
+<img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/61690418-6b84-44ff-9af4-f5000472873a" />
+
 
 
 ### 📈 숫자가 맞을 때까지 들여다보는 공대생 📈
